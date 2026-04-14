@@ -1,0 +1,15 @@
+{
+  "name": "gmail-delete-mcp",
+  "version": "1.0.0",
+  "description": "Gmail Delete MCP Server for Claude.ai",
+  "main": "netlify/functions/mcp.js",
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "googleapis": "^140.0.0"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}
